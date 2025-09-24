@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #F8FAFC;
+    color: #1E293B;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    color: #2E5BBA;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: #1E3F8F;
+  }
+}
+
+@layer components {
+  .sidebar-nav-item {
+    @apply flex items-center px-4 py-2 text-sm text-white/80 hover:text-white hover:bg-wiki-sidebar-hover rounded-md mx-2 transition-colors duration-150;
+  }
+
+  .sidebar-nav-item.active {
+    @apply text-white bg-wiki-sidebar-hover;
+  }
+
+  .sidebar-nav-icon {
+    @apply w-4 h-4 mr-3 flex-shrink-0;
+  }
+
+  .content-section {
+    @apply mb-8;
+  }
+
+  .step-item {
+    @apply flex items-start mb-3 text-sm text-wiki-text;
+  }
+
+  .step-number {
+    @apply flex-shrink-0 w-5 h-5 bg-wiki-sidebar text-white text-xs font-medium rounded-full flex items-center justify-center mr-3 mt-0.5;
+  }
+}
